@@ -1,0 +1,52 @@
+@use "sass:map";
+
+
+
+.container{
+    width: $main-container-witdht;
+    margin: 0 auto;
+}
+
+
+
+nav{
+    background-color: $nav-background-color;
+    padding: ;
+    ul{
+        li.active{
+            color: $color-primario;
+        }
+        li{
+            display: ;
+            padding-left: ;
+            padding-right: ;
+            color: $color-secundario;
+
+            a{
+                text-decoration: ;
+            }
+        }
+
+
+    }
+}
+
+
+figure.card{
+
+    border: $border-width  $border-style  $border-color;
+    display: ;
+    border-radius: mpa.get();
+    img{
+        border-radius: map.get();
+        max-width: 
+    }
+
+    figcaption{
+        font-size: ;
+        margin: ;
+        text-align: ;
+    }
+
+
+}
