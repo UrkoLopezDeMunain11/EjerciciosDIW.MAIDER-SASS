@@ -1,0 +1,2 @@
+Para que no haya que estar todo el rato referescando cad vez que haga un cambio  para no estar haciendo esto tdo el rato al cambar algo: C:\Users\142ga08\Desktop\Egibide\dart-sass-1.57.1-windows-x64\dart-sass\sass scss/style.scss css/style.css
+	hago esto y me olvido --> C:\Users\142ga08\Desktop\Egibide\dart-sass-1.57.1-windows-x64\dart-sass\sass --watch scss/style.scss css/style.css 
