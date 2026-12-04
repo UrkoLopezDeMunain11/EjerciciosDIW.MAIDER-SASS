@@ -2,3 +2,20 @@ Para que no haya que estar todo el rato referescando cad vez que haga un cambio 
 	hago esto y me olvido --> C:\Users\142ga08\Desktop\Egibide\dart-sass-1.57.1-windows-x64\dart-sass\sass --watch scss/style.scss css/style.css 
 para divisiones y cosas de matematicas
 	@use "sass:math"
+
+Directivas
+	@use
+		un scss nuevo donde ahi pondre por ejemplo los clores , fichero connombre _colores.scss y luego desde el sttyle.scss le llamo ahi poeniedo @use "colores";
+		y luego pones dentro del h1 por ejemplo h1{ color: colores._______}
+		- nos permite repartir nuestro codigo y no ponerlo todo en e style, del stye le llamamos mendiante @use
+		- se peude hacer @use "colores" as c; para darle un alias y que no sea tan largo y donde pongo colore. ____ seria ahora c.___
+	@mixim
+		@mixim tarjeta($color_relleno: white){
+			backoground-color:    ;
+			border:  ;
+			border-radius:   ;
+		}
+		lo que va a hacer es agrupar propiedades ese mixim 
+		seia hacer coger una clase de tu hatml ahora y hacer     .container{@include tarjeta}  y me cogeria todas las propiedeades que tendria ese maxim dentro
+	@extend
+		
